@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:18:00.626Z",
+  "generated_at": "2026-12-06T14:22:11.517Z",
   "categories": [
     {
       "slug": "generateurs-de-sites",
@@ -13,8 +13,8 @@
           "description": "A simpler static site generator.",
           "url": "https://www.npmjs.com/package/@11ty/eleventy",
           "updated": "2026-11-03T15:58:04.113Z",
-          "monthly": 1246096,
-          "weekly": 303403
+          "monthly": 1245862,
+          "weekly": 318675
         },
         {
           "name": "@netlify/framework-info",
@@ -22,8 +22,8 @@
           "description": "Framework detection utility",
           "url": "https://www.npmjs.com/package/@netlify/framework-info",
           "updated": "2025-06-10T19:15:59.726Z",
-          "monthly": 491732,
-          "weekly": 114093
+          "monthly": 482120,
+          "weekly": 115063
         },
         {
           "name": "@builder.io/qwik",
@@ -53,22 +53,22 @@
           "weekly": 18974
         },
         {
-          "name": "get-llms-txt",
-          "version": "1.0.9",
-          "description": "Generate LLM-friendly llms.txt files from markdown and MDX content files",
-          "url": "https://www.npmjs.com/package/get-llms-txt",
-          "updated": "2026-11-21T17:49:52.740Z",
-          "monthly": 92762,
-          "weekly": 16056
-        },
-        {
           "name": "@qwik.dev/core",
           "version": "2.0.0-rc.5",
           "description": "An open source framework for building instant loading web apps at any scale, without the extra effort.",
           "url": "https://www.npmjs.com/package/@qwik.dev/core",
           "updated": "2026-11-09T15:48:04.913Z",
-          "monthly": 56094,
-          "weekly": 14664
+          "monthly": 58263,
+          "weekly": 16787
+        },
+        {
+          "name": "get-llms-txt",
+          "version": "1.0.9",
+          "description": "Generate LLM-friendly llms.txt files from markdown and MDX content files",
+          "url": "https://www.npmjs.com/package/get-llms-txt",
+          "updated": "2026-11-21T17:49:52.740Z",
+          "monthly": 93188,
+          "weekly": 15597
         },
         {
           "name": "@takazudo/zfb",
@@ -89,6 +89,15 @@
           "weekly": 7976
         },
         {
+          "name": "@typeroll/mcp-server",
+          "version": "0.45.177",
+          "description": "Typeroll CMS MCP server – connect AI agents to the REST API to manage content and publish static websites.",
+          "url": "https://www.npmjs.com/package/@typeroll/mcp-server",
+          "updated": "2026-12-06T08:35:33.461Z",
+          "monthly": 16661,
+          "weekly": 5690
+        },
+        {
           "name": "@riebeckite/core",
           "version": "0.3.3",
           "description": "Core content pipeline, configuration, and extension APIs for Riebeckite.",
@@ -96,15 +105,6 @@
           "updated": "2026-11-30T06:25:47.669Z",
           "monthly": 23617,
           "weekly": 5072
-        },
-        {
-          "name": "@typeroll/mcp-server",
-          "version": "0.45.172",
-          "description": "Typeroll CMS MCP server – connect AI agents to the REST API to manage content and publish static websites.",
-          "url": "https://www.npmjs.com/package/@typeroll/mcp-server",
-          "updated": "2026-12-04T13:55:43.953Z",
-          "monthly": 16377,
-          "weekly": 5068
         },
         {
           "name": "@takazudo/zfb-adapter-cloudflare",
@@ -125,6 +125,15 @@
           "weekly": 3690
         },
         {
+          "name": "@pagenary/publisher",
+          "version": "2026.9.1",
+          "description": "Multi-tenant documentation static site generator with Markdown, search, SEO snapshots, and docs-as-code publishing.",
+          "url": "https://www.npmjs.com/package/@pagenary/publisher",
+          "updated": "2026-09-09T03:35:07.309Z",
+          "monthly": 10549,
+          "weekly": 2827
+        },
+        {
           "name": "hugoblox",
           "version": "0.12.8",
           "description": "The official CLI for creating and managing HugoBlox sites.",
@@ -132,15 +141,6 @@
           "updated": "2026-04-03T23:30:24.811Z",
           "monthly": 12605,
           "weekly": 2524
-        },
-        {
-          "name": "sourcey",
-          "version": "3.9.5",
-          "description": "Precision documentation from OpenAPI, MCP, Doxygen, godoc, rustdoc, and Markdown. Static HTML you own.",
-          "url": "https://www.npmjs.com/package/sourcey",
-          "updated": "2026-11-08T14:51:56.339Z",
-          "monthly": 11153,
-          "weekly": 2268
         }
       ]
     },
@@ -156,8 +156,8 @@
           "description": "BDD/TDD assertion library for node.js and the browser. Test framework agnostic.",
           "url": "https://www.npmjs.com/package/chai",
           "updated": "2026-09-30T19:18:04.368Z",
-          "monthly": 931464262,
-          "weekly": 228916818
+          "monthly": 916740564,
+          "weekly": 231599768
         },
         {
           "name": "expect-type",
@@ -165,8 +165,8 @@
           "description": "[![CI](https://github.com/mmkal/expect-type/actions/workflows/ci.yml/badge.svg)](https://github.com/mmkal/expect-type/actions/workflows/ci.yml) ![npm](https://img.shields.io/npm/dt/expect-type) [![X Follow](https://img.shields.io/twitter/follow/mmkal)](ht",
           "url": "https://www.npmjs.com/package/expect-type",
           "updated": "2026-06-25T13:41:23.573Z",
-          "monthly": 713696951,
-          "weekly": 170045505
+          "monthly": 705454163,
+          "weekly": 178566113
         },
         {
           "name": "@testing-library/dom",
@@ -183,8 +183,17 @@
           "description": "Accessibility engine for automated Web UI testing",
           "url": "https://www.npmjs.com/package/axe-core",
           "updated": "2026-11-16T11:56:28.504Z",
-          "monthly": 505852820,
-          "weekly": 119453877
+          "monthly": 499480031,
+          "weekly": 125219327
+        },
+        {
+          "name": "@testing-library/jest-dom",
+          "version": "8.0.0",
+          "description": "Custom jest matchers to test the state of the DOM",
+          "url": "https://www.npmjs.com/package/@testing-library/jest-dom",
+          "updated": "2026-11-19T03:09:34.583Z",
+          "monthly": 428112147,
+          "weekly": 109607754
         },
         {
           "name": "@testing-library/react",
@@ -196,22 +205,13 @@
           "weekly": 105606194
         },
         {
-          "name": "@testing-library/jest-dom",
-          "version": "8.0.0",
-          "description": "Custom jest matchers to test the state of the DOM",
-          "url": "https://www.npmjs.com/package/@testing-library/jest-dom",
-          "updated": "2026-11-19T03:09:34.583Z",
-          "monthly": 435805300,
-          "weekly": 104336613
-        },
-        {
           "name": "@testing-library/user-event",
           "version": "14.6.14",
           "description": "Fire events the same way the user does",
           "url": "https://www.npmjs.com/package/@testing-library/user-event",
           "updated": "2026-12-02T03:04:57.204Z",
-          "monthly": 392797184,
-          "weekly": 94615941
+          "monthly": 393799523,
+          "weekly": 98687233
         },
         {
           "name": "deep-eql",
@@ -219,8 +219,8 @@
           "description": "Improved deep equality testing for Node.js and the browser.",
           "url": "https://www.npmjs.com/package/deep-eql",
           "updated": "2024-06-03T08:03:16.644Z",
-          "monthly": 329667893,
-          "weekly": 79140694
+          "monthly": 322761795,
+          "weekly": 79856046
         },
         {
           "name": "fast-check",
@@ -228,8 +228,8 @@
           "description": "Property based testing framework for JavaScript (like QuickCheck)",
           "url": "https://www.npmjs.com/package/fast-check",
           "updated": "2026-11-21T22:44:30.307Z",
-          "monthly": 318173220,
-          "weekly": 71213830
+          "monthly": 314720383,
+          "weekly": 71271644
         },
         {
           "name": "jest",
@@ -246,8 +246,8 @@
           "description": "Delightful JavaScript Testing.",
           "url": "https://www.npmjs.com/package/jest-cli",
           "updated": "2026-09-18T13:58:36.368Z",
-          "monthly": 262553086,
-          "weekly": 63301806
+          "monthly": 255871275,
+          "weekly": 63848457
         },
         {
           "name": "@jest/core",
@@ -255,8 +255,8 @@
           "description": "Delightful JavaScript Testing.",
           "url": "https://www.npmjs.com/package/@jest/core",
           "updated": "2026-09-18T13:57:12.315Z",
-          "monthly": 261611555,
-          "weekly": 60453738
+          "monthly": 260755776,
+          "weekly": 62850974
         },
         {
           "name": "memfs",
@@ -273,8 +273,8 @@
           "description": "Low-level network interception library for Node.js.",
           "url": "https://www.npmjs.com/package/@mswjs/interceptors",
           "updated": "2026-12-04T11:01:21.346Z",
-          "monthly": 160053199,
-          "weekly": 38017391
+          "monthly": 160206159,
+          "weekly": 39720513
         },
         {
           "name": "msw",
@@ -282,8 +282,8 @@
           "description": "The industry standard for API mocking in JavaScript.",
           "url": "https://www.npmjs.com/package/msw",
           "updated": "2026-12-05T01:22:43.749Z",
-          "monthly": 152055499,
-          "weekly": 36280118
+          "monthly": 148869014,
+          "weekly": 38294713
         }
       ]
     },
@@ -299,8 +299,8 @@
           "description": "ANSI escape codes for styling strings in the terminal",
           "url": "https://www.npmjs.com/package/ansi-styles",
           "updated": "2026-07-26T14:57:36.835Z",
-          "monthly": 4024344887,
-          "weekly": 945348208
+          "monthly": 4020878926,
+          "weekly": 977327302
         },
         {
           "name": "commander",
@@ -308,8 +308,8 @@
           "description": "the complete solution for node.js command-line programs",
           "url": "https://www.npmjs.com/package/commander",
           "updated": "2026-11-07T01:27:22.311Z",
-          "monthly": 3301788372,
-          "weekly": 776604513
+          "monthly": 3301110938,
+          "weekly": 805729510
         },
         {
           "name": "string-width",
@@ -317,8 +317,8 @@
           "description": "Get the visual width of a string - the number of columns required to display it",
           "url": "https://www.npmjs.com/package/string-width",
           "updated": "2026-11-11T16:32:37.637Z",
-          "monthly": 3136649132,
-          "weekly": 735773767
+          "monthly": 3133258606,
+          "weekly": 760005503
         },
         {
           "name": "ansi-regex",
@@ -326,17 +326,8 @@
           "description": "Regular expression for matching ANSI escape codes",
           "url": "https://www.npmjs.com/package/ansi-regex",
           "updated": "2026-11-08T11:31:30.760Z",
-          "monthly": 3008190635,
-          "weekly": 727897472
-        },
-        {
-          "name": "chalk",
-          "version": "6.0.1",
-          "description": "Terminal string styling done right",
-          "url": "https://www.npmjs.com/package/chalk",
-          "updated": "2026-09-27T03:40:44.397Z",
-          "monthly": 2792064540,
-          "weekly": 681874469
+          "monthly": 2951550695,
+          "weekly": 733280898
         },
         {
           "name": "supports-color",
@@ -344,8 +335,17 @@
           "description": "Detect whether a terminal supports color",
           "url": "https://www.npmjs.com/package/supports-color",
           "updated": "2026-07-26T15:13:36.815Z",
-          "monthly": 2899237949,
-          "weekly": 677356615
+          "monthly": 2837241133,
+          "weekly": 705505486
+        },
+        {
+          "name": "chalk",
+          "version": "6.0.1",
+          "description": "Terminal string styling done right",
+          "url": "https://www.npmjs.com/package/chalk",
+          "updated": "2026-09-27T03:40:44.397Z",
+          "monthly": 2735698476,
+          "weekly": 687845566
         },
         {
           "name": "wrap-ansi",
@@ -357,13 +357,22 @@
           "weekly": 635438732
         },
         {
+          "name": "has-flag",
+          "version": "5.0.1",
+          "description": "Check if argv has a specific flag",
+          "url": "https://www.npmjs.com/package/has-flag",
+          "updated": "2021-07-19T17:30:54.122Z",
+          "monthly": 1761742171,
+          "weekly": 422226920
+        },
+        {
           "name": "yargs-parser",
           "version": "22.0.0",
           "description": "the mighty option parser used by yargs",
           "url": "https://www.npmjs.com/package/yargs-parser",
           "updated": "2025-05-26T20:12:00.864Z",
-          "monthly": 1669711594,
-          "weekly": 409753611
+          "monthly": 1638403820,
+          "weekly": 413619825
         },
         {
           "name": "yargs",
@@ -371,17 +380,8 @@
           "description": "yargs the modern, pirate-themed, successor to optimist.",
           "url": "https://www.npmjs.com/package/yargs",
           "updated": "2026-09-20T22:34:11.798Z",
-          "monthly": 1666483545,
-          "weekly": 409470250
-        },
-        {
-          "name": "has-flag",
-          "version": "5.0.1",
-          "description": "Check if argv has a specific flag",
-          "url": "https://www.npmjs.com/package/has-flag",
-          "updated": "2021-07-19T17:30:54.122Z",
-          "monthly": 1764523416,
-          "weekly": 408607794
+          "monthly": 1634522801,
+          "weekly": 413332657
         },
         {
           "name": "argparse",
@@ -389,8 +389,8 @@
           "description": "CLI arguments parser. Native port of python's argparse.",
           "url": "https://www.npmjs.com/package/argparse",
           "updated": "2026-10-24T07:16:22.794Z",
-          "monthly": 1617950961,
-          "weekly": 380782695
+          "monthly": 1618923607,
+          "weekly": 395075272
         },
         {
           "name": "cliui",
@@ -398,8 +398,8 @@
           "description": "easily create complex multi-column command-line-interfaces",
           "url": "https://www.npmjs.com/package/cliui",
           "updated": "2025-03-17T02:36:25.499Z",
-          "monthly": 1556794789,
-          "weekly": 369511769
+          "monthly": 1527565681,
+          "weekly": 386284081
         },
         {
           "name": "picocolors",
@@ -416,8 +416,8 @@
           "description": "Get your PATH prepended with locally installed binaries",
           "url": "https://www.npmjs.com/package/npm-run-path",
           "updated": "2024-08-26T08:40:09.814Z",
-          "monthly": 949560070,
-          "weekly": 219794491
+          "monthly": 927563022,
+          "weekly": 230155098
         },
         {
           "name": "ansi-escapes",
@@ -425,8 +425,8 @@
           "description": "ANSI escape codes for manipulating the terminal",
           "url": "https://www.npmjs.com/package/ansi-escapes",
           "updated": "2026-02-04T16:21:10.230Z",
-          "monthly": 756920064,
-          "weekly": 183769958
+          "monthly": 739838693,
+          "weekly": 185449963
         }
       ]
     },
@@ -442,8 +442,8 @@
           "description": "A markdown parser built for speed",
           "url": "https://www.npmjs.com/package/marked",
           "updated": "2026-11-30T17:06:49.936Z",
-          "monthly": 578330633,
-          "weekly": 143630693
+          "monthly": 569468390,
+          "weekly": 145360303
         },
         {
           "name": "unist-util-visit",
@@ -451,8 +451,17 @@
           "description": "unist utility to visit nodes",
           "url": "https://www.npmjs.com/package/unist-util-visit",
           "updated": "2026-10-24T18:44:36.789Z",
-          "monthly": 475932595,
-          "weekly": 113323445
+          "monthly": 468933891,
+          "weekly": 119219543
+        },
+        {
+          "name": "mdast-util-from-markdown",
+          "version": "2.1.0",
+          "description": "mdast utility to parse markdown",
+          "url": "https://www.npmjs.com/package/mdast-util-from-markdown",
+          "updated": "2026-10-03T13:54:10.858Z",
+          "monthly": 416877950,
+          "weekly": 106328954
         },
         {
           "name": "micromark",
@@ -469,17 +478,8 @@
           "description": "mdast utility to get the plain text content of a node",
           "url": "https://www.npmjs.com/package/mdast-util-to-string",
           "updated": "2023-07-07T16:19:50.488Z",
-          "monthly": 412378079,
-          "weekly": 101309011
-        },
-        {
-          "name": "mdast-util-from-markdown",
-          "version": "2.1.0",
-          "description": "mdast utility to parse markdown",
-          "url": "https://www.npmjs.com/package/mdast-util-from-markdown",
-          "updated": "2026-10-03T13:54:10.858Z",
-          "monthly": 422354768,
-          "weekly": 100574210
+          "monthly": 405506169,
+          "weekly": 102589618
         },
         {
           "name": "mdast-util-to-hast",
@@ -487,8 +487,17 @@
           "description": "mdast utility to transform to hast",
           "url": "https://www.npmjs.com/package/mdast-util-to-hast",
           "updated": "2026-11-13T12:35:32.398Z",
-          "monthly": 374114602,
-          "weekly": 92326746
+          "monthly": 368378626,
+          "weekly": 93417688
+        },
+        {
+          "name": "micromark-extension-gfm-table",
+          "version": "2.1.2",
+          "description": "micromark extension to support GFM tables",
+          "url": "https://www.npmjs.com/package/micromark-extension-gfm-table",
+          "updated": "2026-09-11T14:20:25.808Z",
+          "monthly": 347522864,
+          "weekly": 88827278
         },
         {
           "name": "mdast-util-phrasing",
@@ -500,22 +509,13 @@
           "weekly": 88528987
         },
         {
-          "name": "micromark-extension-gfm-table",
-          "version": "2.1.2",
-          "description": "micromark extension to support GFM tables",
-          "url": "https://www.npmjs.com/package/micromark-extension-gfm-table",
-          "updated": "2026-09-11T14:20:25.808Z",
-          "monthly": 352743472,
-          "weekly": 87676001
-        },
-        {
           "name": "mdast-util-gfm-table",
           "version": "2.0.1",
           "description": "mdast extension to parse and serialize GFM tables",
           "url": "https://www.npmjs.com/package/mdast-util-gfm-table",
           "updated": "2026-11-03T20:05:09.360Z",
-          "monthly": 334737597,
-          "weekly": 83235248
+          "monthly": 329826994,
+          "weekly": 84331695
         },
         {
           "name": "mdast-util-find-and-replace",
@@ -523,8 +523,8 @@
           "description": "mdast utility to find and replace text in a tree",
           "url": "https://www.npmjs.com/package/mdast-util-find-and-replace",
           "updated": "2026-11-20T09:55:41.325Z",
-          "monthly": 334114492,
-          "weekly": 83158022
+          "monthly": 329209583,
+          "weekly": 84264130
         },
         {
           "name": "mdast-util-gfm-task-list-item",
@@ -532,17 +532,8 @@
           "description": "mdast extension to parse and serialize GFM task list items",
           "url": "https://www.npmjs.com/package/mdast-util-gfm-task-list-item",
           "updated": "2026-11-06T12:06:37.571Z",
-          "monthly": 332442325,
-          "weekly": 82644281
-        },
-        {
-          "name": "micromark-extension-gfm-strikethrough",
-          "version": "2.1.0",
-          "description": "micromark extension to support GFM strikethrough",
-          "url": "https://www.npmjs.com/package/micromark-extension-gfm-strikethrough",
-          "updated": "2024-07-05T09:35:26.227Z",
-          "monthly": 331252294,
-          "weekly": 82306482
+          "monthly": 327613239,
+          "weekly": 83729727
         },
         {
           "name": "micromark-extension-gfm-footnote",
@@ -550,8 +541,17 @@
           "description": "micromark extension to support GFM footnotes",
           "url": "https://www.npmjs.com/package/micromark-extension-gfm-footnote",
           "updated": "2024-07-05T12:22:49.339Z",
-          "monthly": 330851642,
-          "weekly": 82277888
+          "monthly": 326099627,
+          "weekly": 83402330
+        },
+        {
+          "name": "micromark-extension-gfm-strikethrough",
+          "version": "2.1.0",
+          "description": "micromark extension to support GFM strikethrough",
+          "url": "https://www.npmjs.com/package/micromark-extension-gfm-strikethrough",
+          "updated": "2024-07-05T09:35:26.227Z",
+          "monthly": 326347472,
+          "weekly": 83400205
         },
         {
           "name": "mdast-util-gfm",
@@ -559,8 +559,8 @@
           "description": "mdast extension to parse and serialize GFM (GitHub Flavored Markdown)",
           "url": "https://www.npmjs.com/package/mdast-util-gfm",
           "updated": "2025-02-10T12:33:52.269Z",
-          "monthly": 329035655,
-          "weekly": 81841884
+          "monthly": 324143630,
+          "weekly": 82929706
         },
         {
           "name": "micromark-extension-gfm",
@@ -568,8 +568,8 @@
           "description": "micromark extension to support GFM (GitHub Flavored Markdown)",
           "url": "https://www.npmjs.com/package/micromark-extension-gfm",
           "updated": "2023-06-26T17:08:15.954Z",
-          "monthly": 327135480,
-          "weekly": 81420912
+          "monthly": 322301144,
+          "weekly": 82509523
         }
       ]
     },
@@ -594,26 +594,8 @@
           "description": "visx group",
           "url": "https://www.npmjs.com/package/@visx/group",
           "updated": "2026-06-11T21:35:59.627Z",
-          "monthly": 50013541,
-          "weekly": 12381079
-        },
-        {
-          "name": "@visx/vendor",
-          "version": "4.0.0",
-          "description": "vendored packages for visx",
-          "url": "https://www.npmjs.com/package/@visx/vendor",
-          "updated": "2026-06-11T21:36:51.615Z",
-          "monthly": 49025660,
-          "weekly": 12124468
-        },
-        {
-          "name": "@visx/point",
-          "version": "4.0.0",
-          "description": "visx point",
-          "url": "https://www.npmjs.com/package/@visx/point",
-          "updated": "2026-06-11T21:36:24.499Z",
-          "monthly": 47725680,
-          "weekly": 11851981
+          "monthly": 49219034,
+          "weekly": 12592430
         },
         {
           "name": "@visx/scale",
@@ -621,8 +603,17 @@
           "description": "visx scale",
           "url": "https://www.npmjs.com/package/@visx/scale",
           "updated": "2026-06-11T21:38:36.669Z",
-          "monthly": 49705535,
-          "weekly": 11820648
+          "monthly": 49045867,
+          "weekly": 12559448
+        },
+        {
+          "name": "@visx/vendor",
+          "version": "4.0.0",
+          "description": "vendored packages for visx",
+          "url": "https://www.npmjs.com/package/@visx/vendor",
+          "updated": "2026-06-11T21:36:51.615Z",
+          "monthly": 48260749,
+          "weekly": 12332239
         },
         {
           "name": "@visx/shape",
@@ -630,8 +621,17 @@
           "description": "visx shape",
           "url": "https://www.npmjs.com/package/@visx/shape",
           "updated": "2026-06-11T21:39:08.829Z",
-          "monthly": 49069106,
-          "weekly": 11683513
+          "monthly": 49198479,
+          "weekly": 12201640
+        },
+        {
+          "name": "@visx/point",
+          "version": "4.0.0",
+          "description": "visx point",
+          "url": "https://www.npmjs.com/package/@visx/point",
+          "updated": "2026-06-11T21:36:24.499Z",
+          "monthly": 46980911,
+          "weekly": 12059481
         },
         {
           "name": "echarts",
@@ -639,8 +639,8 @@
           "description": "Apache ECharts is a powerful, interactive charting and data visualization library for browser",
           "url": "https://www.npmjs.com/package/echarts",
           "updated": "2026-05-19T17:52:11.076Z",
-          "monthly": 47472364,
-          "weekly": 11530197
+          "monthly": 46630056,
+          "weekly": 11710613
         },
         {
           "name": "@visx/event",
@@ -648,8 +648,8 @@
           "description": "visx event",
           "url": "https://www.npmjs.com/package/@visx/event",
           "updated": "2026-06-11T21:37:47.929Z",
-          "monthly": 43812358,
-          "weekly": 11172923
+          "monthly": 43199527,
+          "weekly": 11376424
         },
         {
           "name": "@visx/responsive",
@@ -666,8 +666,8 @@
           "description": "visx grid",
           "url": "https://www.npmjs.com/package/@visx/grid",
           "updated": "2026-06-11T21:39:50.211Z",
-          "monthly": 42824204,
-          "weekly": 10492170
+          "monthly": 42990266,
+          "weekly": 10927858
         },
         {
           "name": "ag-charts-types",
@@ -675,8 +675,8 @@
           "description": "Advanced Charting / Charts supporting Javascript / Typescript / React / Angular / Vue",
           "url": "https://www.npmjs.com/package/ag-charts-types",
           "updated": "2026-11-04T08:40:20.847Z",
-          "monthly": 23567357,
-          "weekly": 5273196
+          "monthly": 22709375,
+          "weekly": 5363117
         },
         {
           "name": "highcharts",
@@ -684,8 +684,8 @@
           "description": "JavaScript charting framework",
           "url": "https://www.npmjs.com/package/highcharts",
           "updated": "2026-09-20T12:53:02.677Z",
-          "monthly": 15377334,
-          "weekly": 3728662
+          "monthly": 14833173,
+          "weekly": 3767814
         },
         {
           "name": "apexcharts",
@@ -693,8 +693,8 @@
           "description": "A JavaScript Chart Library",
           "url": "https://www.npmjs.com/package/apexcharts",
           "updated": "2026-11-30T14:54:00.084Z",
-          "monthly": 12368947,
-          "weekly": 2911359
+          "monthly": 12352328,
+          "weekly": 3007508
         },
         {
           "name": "ag-charts-community",
@@ -706,13 +706,13 @@
           "weekly": 2618731
         },
         {
-          "name": "@visx/axis",
-          "version": "4.0.0",
-          "description": "visx axis",
-          "url": "https://www.npmjs.com/package/@visx/axis",
-          "updated": "2026-06-11T21:39:33.655Z",
-          "monthly": 10208823,
-          "weekly": 2150848
+          "name": "ag-charts-core",
+          "version": "14.3.0",
+          "description": "Advanced Charting / Charts supporting Javascript / Typescript / React / Angular / Vue",
+          "url": "https://www.npmjs.com/package/ag-charts-core",
+          "updated": "2026-11-04T08:42:26.227Z",
+          "monthly": 9407888,
+          "weekly": 2233144
         }
       ]
     },
@@ -728,8 +728,8 @@
           "description": "AI SDK by Vercel - build apps like ChatGPT, Claude, Gemini, and more with a single interface for any model using the Vercel AI Gateway or go direct to OpenAI, Anthropic, Google, or any other model provider.",
           "url": "https://www.npmjs.com/package/ai",
           "updated": "2026-12-04T22:06:38.110Z",
-          "monthly": 200253308,
-          "weekly": 48390104
+          "monthly": 196685033,
+          "weekly": 49051245
         },
         {
           "name": "@earendil-works/pi-ai",
@@ -737,8 +737,8 @@
           "description": "Unified LLM API with automatic model discovery and provider configuration",
           "url": "https://www.npmjs.com/package/@earendil-works/pi-ai",
           "updated": "2026-12-03T12:35:28.955Z",
-          "monthly": 52394562,
-          "weekly": 13663862
+          "monthly": 52055947,
+          "weekly": 13888933
         },
         {
           "name": "@opentelemetry/instrumentation-openai",
@@ -746,8 +746,8 @@
           "description": "OpenTelemetry instrumentation for the `openai` OpenAI client library",
           "url": "https://www.npmjs.com/package/@opentelemetry/instrumentation-openai",
           "updated": "2026-12-03T16:06:55.629Z",
-          "monthly": 51707293,
-          "weekly": 12874370
+          "monthly": 50638178,
+          "weekly": 12980978
         },
         {
           "name": "@earendil-works/pi-agent-core",
@@ -755,8 +755,8 @@
           "description": "General-purpose agent with transport abstraction, state management, and attachment support",
           "url": "https://www.npmjs.com/package/@earendil-works/pi-agent-core",
           "updated": "2026-12-03T12:36:23.610Z",
-          "monthly": 38392143,
-          "weekly": 10207192
+          "monthly": 38188772,
+          "weekly": 10376001
         },
         {
           "name": "am-i-vibing",
@@ -764,8 +764,8 @@
           "description": "Detect agentic coding environments and AI assistant tools",
           "url": "https://www.npmjs.com/package/am-i-vibing",
           "updated": "2026-06-23T15:54:00.577Z",
-          "monthly": 38087947,
-          "weekly": 9467334
+          "monthly": 37778096,
+          "weekly": 9576139
         },
         {
           "name": "@langchain/core",
@@ -773,8 +773,8 @@
           "description": "Core LangChain.js abstractions and schemas",
           "url": "https://www.npmjs.com/package/@langchain/core",
           "updated": "2026-12-03T18:51:25.152Z",
-          "monthly": 37165508,
-          "weekly": 8633898
+          "monthly": 37122629,
+          "weekly": 9063363
         },
         {
           "name": "@earendil-works/pi-coding-agent",
@@ -782,8 +782,8 @@
           "description": "Coding agent CLI with read, bash, edit, write tools and session management",
           "url": "https://www.npmjs.com/package/@earendil-works/pi-coding-agent",
           "updated": "2026-12-03T12:40:45.354Z",
-          "monthly": 30800827,
-          "weekly": 8349711
+          "monthly": 30707058,
+          "weekly": 8480499
         },
         {
           "name": "@langchain/openai",
@@ -791,8 +791,8 @@
           "description": "OpenAI integrations for LangChain.js",
           "url": "https://www.npmjs.com/package/@langchain/openai",
           "updated": "2026-12-01T18:18:37.457Z",
-          "monthly": 22324936,
-          "weekly": 5419466
+          "monthly": 22318686,
+          "weekly": 5674984
         },
         {
           "name": "@json-render/core",
@@ -800,8 +800,8 @@
           "description": "JSON becomes real things. Define your catalog, register your components, let AI generate.",
           "url": "https://www.npmjs.com/package/@json-render/core",
           "updated": "2026-11-19T06:02:04.973Z",
-          "monthly": 17491957,
-          "weekly": 4909774
+          "monthly": 17454988,
+          "weekly": 5101081
         },
         {
           "name": "@tanstack/ai",
@@ -809,8 +809,8 @@
           "description": "Type-safe TypeScript AI SDK for streaming chat, tool calling, agents, structured outputs, and multimodal generation.",
           "url": "https://www.npmjs.com/package/@tanstack/ai",
           "updated": "2026-12-01T13:31:24.580Z",
-          "monthly": 16343730,
-          "weekly": 4879876
+          "monthly": 16553723,
+          "weekly": 4981013
         },
         {
           "name": "assistant-stream",
@@ -818,8 +818,8 @@
           "description": "Streaming utilities for AI assistants",
           "url": "https://www.npmjs.com/package/assistant-stream",
           "updated": "2026-11-22T18:53:47.709Z",
-          "monthly": 16552005,
-          "weekly": 4179092
+          "monthly": 16656175,
+          "weekly": 4336499
         },
         {
           "name": "langchain",
@@ -827,8 +827,8 @@
           "description": "Typescript bindings for langchain",
           "url": "https://www.npmjs.com/package/langchain",
           "updated": "2026-12-03T18:52:31.176Z",
-          "monthly": 17493764,
-          "weekly": 4036986
+          "monthly": 17429481,
+          "weekly": 4249557
         },
         {
           "name": "hyparquet",
