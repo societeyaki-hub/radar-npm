@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:56:29.203Z",
+  "generated_at": "2026-12-17T11:38:28.752Z",
   "categories": [
     {
       "slug": "generateurs-de-sites",
@@ -90,10 +90,10 @@
         },
         {
           "name": "@typeroll/mcp-server",
-          "version": "0.45.204",
+          "version": "0.45.205",
           "description": "Typeroll CMS MCP server – connect AI agents to the REST API to manage content and publish static websites.",
           "url": "https://www.npmjs.com/package/@typeroll/mcp-server",
-          "updated": "2026-12-16T02:44:18.989Z",
+          "updated": "2026-12-16T19:40:04.456Z",
           "monthly": 20554,
           "weekly": 7841
         },
@@ -116,6 +116,15 @@
           "weekly": 6831
         },
         {
+          "name": "ecopages",
+          "version": "0.14.0",
+          "description": "CLI utilities for Ecopages",
+          "url": "https://www.npmjs.com/package/ecopages",
+          "updated": "2026-12-17T11:15:56.247Z",
+          "monthly": 13973,
+          "weekly": 6827
+        },
+        {
           "name": "@takazudo/zfb-adapter-cloudflare",
           "version": "9.1.0",
           "description": "Content-site engine on the web's Request/Response model — prerender to static HTML, serve on Cloudflare Workers, or run as a local content server inside your app. One Rust binary. Cloudflare adapter: Workers Static Assets (Pages-compatible).",
@@ -123,15 +132,6 @@
           "updated": "2026-12-15T17:47:04.114Z",
           "monthly": 15630,
           "weekly": 4811
-        },
-        {
-          "name": "docula",
-          "version": "3.0.3",
-          "description": "Beautiful Website for Your Projects",
-          "url": "https://www.npmjs.com/package/docula",
-          "updated": "2026-11-19T22:08:47.629Z",
-          "monthly": 12275,
-          "weekly": 3685
         },
         {
           "name": "@riebeckite/core",
@@ -224,10 +224,10 @@
         },
         {
           "name": "fast-check",
-          "version": "4.11.0",
+          "version": "5.0.1",
           "description": "Property based testing framework for JavaScript (like QuickCheck)",
           "url": "https://www.npmjs.com/package/fast-check",
-          "updated": "2026-11-21T22:44:30.307Z",
+          "updated": "2026-12-17T07:49:08.778Z",
           "monthly": 310675046,
           "weekly": 68865835
         },
@@ -277,13 +277,13 @@
           "weekly": 41920486
         },
         {
-          "name": "ts-jest",
-          "version": "29.4.15",
-          "description": "A Jest transformer with source map support that lets you use Jest to test projects written in TypeScript",
-          "url": "https://www.npmjs.com/package/ts-jest",
-          "updated": "2026-10-15T05:41:43.481Z",
-          "monthly": 151308763,
-          "weekly": 36203675
+          "name": "msw",
+          "version": "3.0.11",
+          "description": "The industry standard for API mocking in JavaScript.",
+          "url": "https://www.npmjs.com/package/msw",
+          "updated": "2026-12-15T01:20:05.376Z",
+          "monthly": 161321768,
+          "weekly": 39744128
         }
       ]
     },
@@ -349,10 +349,10 @@
         },
         {
           "name": "wrap-ansi",
-          "version": "10.0.2",
+          "version": "11.0.0",
           "description": "Wordwrap a string with ANSI escape codes",
           "url": "https://www.npmjs.com/package/wrap-ansi",
-          "updated": "2026-09-21T04:09:32.260Z",
+          "updated": "2026-12-16T16:13:56.390Z",
           "monthly": 2704907998,
           "weekly": 651151458
         },
@@ -393,6 +393,15 @@
           "weekly": 411864072
         },
         {
+          "name": "cliui",
+          "version": "9.0.1",
+          "description": "easily create complex multi-column command-line-interfaces",
+          "url": "https://www.npmjs.com/package/cliui",
+          "updated": "2025-03-17T02:36:25.499Z",
+          "monthly": 1625436230,
+          "weekly": 395547149
+        },
+        {
           "name": "picocolors",
           "version": "1.1.1",
           "description": "The tiniest and the fastest library for terminal output formatting with ANSI colors",
@@ -402,31 +411,22 @@
           "weekly": 384345655
         },
         {
-          "name": "rimraf",
-          "version": "6.1.5",
-          "description": "A deep deletion module for node (like `rm -rf`)",
-          "url": "https://www.npmjs.com/package/rimraf",
-          "updated": "2026-12-12T22:09:11.093Z",
-          "monthly": 929496644,
-          "weekly": 218819598
+          "name": "ansi-escapes",
+          "version": "7.3.0",
+          "description": "ANSI escape codes for manipulating the terminal",
+          "url": "https://www.npmjs.com/package/ansi-escapes",
+          "updated": "2026-02-04T16:21:10.230Z",
+          "monthly": 762392907,
+          "weekly": 187830459
         },
         {
-          "name": "optionator",
-          "version": "0.9.4",
-          "description": "option parsing and help generation",
-          "url": "https://www.npmjs.com/package/optionator",
-          "updated": "2024-04-26T22:17:51.408Z",
-          "monthly": 857076820,
-          "weekly": 211516636
-        },
-        {
-          "name": "cli-cursor",
-          "version": "5.0.0",
-          "description": "Toggle the CLI cursor",
-          "url": "https://www.npmjs.com/package/cli-cursor",
-          "updated": "2024-07-26T14:02:26.233Z",
-          "monthly": 762347911,
-          "weekly": 187946516
+          "name": "slice-ansi",
+          "version": "10.0.1",
+          "description": "Slice a string with ANSI escape codes",
+          "url": "https://www.npmjs.com/package/slice-ansi",
+          "updated": "2026-11-08T18:04:33.842Z",
+          "monthly": 695151962,
+          "weekly": 168684456
         }
       ]
     },
@@ -482,15 +482,6 @@
           "weekly": 107864671
         },
         {
-          "name": "mdast-util-to-markdown",
-          "version": "2.2.6",
-          "description": "mdast utility to serialize markdown",
-          "url": "https://www.npmjs.com/package/mdast-util-to-markdown",
-          "updated": "2026-12-04T11:09:09.763Z",
-          "monthly": 402843308,
-          "weekly": 101984907
-        },
-        {
           "name": "mdast-util-to-hast",
           "version": "13.2.2",
           "description": "mdast utility to transform to hast",
@@ -518,13 +509,22 @@
           "weekly": 93969354
         },
         {
-          "name": "markdown-table",
-          "version": "3.1.0",
-          "description": "Generate a markdown (GFM) table",
-          "url": "https://www.npmjs.com/package/markdown-table",
-          "updated": "2026-11-03T19:42:56.330Z",
-          "monthly": 358844253,
-          "weekly": 89815442
+          "name": "micromark-extension-gfm-table",
+          "version": "2.1.2",
+          "description": "micromark extension to support GFM tables",
+          "url": "https://www.npmjs.com/package/micromark-extension-gfm-table",
+          "updated": "2026-09-11T14:20:25.808Z",
+          "monthly": 373441287,
+          "weekly": 91478959
+        },
+        {
+          "name": "mdast-util-gfm-table",
+          "version": "2.0.1",
+          "description": "mdast extension to parse and serialize GFM tables",
+          "url": "https://www.npmjs.com/package/mdast-util-gfm-table",
+          "updated": "2026-11-03T20:05:09.360Z",
+          "monthly": 346902677,
+          "weekly": 86989777
         },
         {
           "name": "mdast-util-find-and-replace",
@@ -536,40 +536,40 @@
           "weekly": 86786169
         },
         {
-          "name": "mdast-util-gfm-autolink-literal",
-          "version": "2.1.2",
-          "description": "mdast extension to parse and serialize GFM autolink literals",
-          "url": "https://www.npmjs.com/package/mdast-util-gfm-autolink-literal",
-          "updated": "2026-11-20T12:22:44.048Z",
-          "monthly": 351462185,
-          "weekly": 86499077
+          "name": "mdast-util-gfm-task-list-item",
+          "version": "2.0.1",
+          "description": "mdast extension to parse and serialize GFM task list items",
+          "url": "https://www.npmjs.com/package/mdast-util-gfm-task-list-item",
+          "updated": "2026-11-06T12:06:37.571Z",
+          "monthly": 344419041,
+          "weekly": 86267540
         },
         {
-          "name": "micromark-extension-gfm-footnote",
+          "name": "micromark-extension-gfm-strikethrough",
           "version": "2.1.0",
-          "description": "micromark extension to support GFM footnotes",
-          "url": "https://www.npmjs.com/package/micromark-extension-gfm-footnote",
-          "updated": "2024-07-05T12:22:49.339Z",
-          "monthly": 342819308,
-          "weekly": 85705777
+          "description": "micromark extension to support GFM strikethrough",
+          "url": "https://www.npmjs.com/package/micromark-extension-gfm-strikethrough",
+          "updated": "2024-07-05T09:35:26.227Z",
+          "monthly": 351046544,
+          "weekly": 86133273
         },
         {
-          "name": "micromark-extension-gfm-tagfilter",
-          "version": "2.0.0",
-          "description": "micromark extension to support GFM tagfilter",
-          "url": "https://www.npmjs.com/package/micromark-extension-gfm-tagfilter",
-          "updated": "2023-06-23T11:00:35.241Z",
-          "monthly": 347028660,
-          "weekly": 85255196
+          "name": "mdast-util-gfm",
+          "version": "3.1.0",
+          "description": "mdast extension to parse and serialize GFM (GitHub Flavored Markdown)",
+          "url": "https://www.npmjs.com/package/mdast-util-gfm",
+          "updated": "2025-02-10T12:33:52.269Z",
+          "monthly": 349112832,
+          "weekly": 85676993
         },
         {
-          "name": "mdast-util-gfm-footnote",
-          "version": "2.1.0",
-          "description": "mdast extension to parse and serialize GFM footnotes",
-          "url": "https://www.npmjs.com/package/mdast-util-gfm-footnote",
-          "updated": "2025-02-10T11:52:23.193Z",
-          "monthly": 336408727,
-          "weekly": 82518388
+          "name": "micromark-extension-gfm",
+          "version": "3.0.0",
+          "description": "micromark extension to support GFM (GitHub Flavored Markdown)",
+          "url": "https://www.npmjs.com/package/micromark-extension-gfm",
+          "updated": "2023-06-26T17:08:15.954Z",
+          "monthly": 339165555,
+          "weekly": 85019371
         }
       ]
     },
@@ -697,15 +697,6 @@
           "weekly": 3136060
         },
         {
-          "name": "ag-charts-community",
-          "version": "15.0.0",
-          "description": "Advanced Charting / Charts supporting Javascript / Typescript / React / Angular / Vue",
-          "url": "https://www.npmjs.com/package/ag-charts-community",
-          "updated": "2026-12-09T14:05:36.982Z",
-          "monthly": 11250336,
-          "weekly": 2699613
-        },
-        {
           "name": "echarts-for-react",
           "version": "3.1.0",
           "description": " Apache Echarts components for React.",
@@ -713,6 +704,15 @@
           "updated": "2026-11-17T11:25:42.928Z",
           "monthly": 9742463,
           "weekly": 2341570
+        },
+        {
+          "name": "ag-charts-core",
+          "version": "15.0.0",
+          "description": "Advanced Charting / Charts supporting Javascript / Typescript / React / Angular / Vue",
+          "url": "https://www.npmjs.com/package/ag-charts-core",
+          "updated": "2026-12-09T14:03:42.004Z",
+          "monthly": 9238064,
+          "weekly": 2262454
         }
       ]
     },
@@ -724,39 +724,39 @@
       "items": [
         {
           "name": "ai",
-          "version": "7.1.7",
+          "version": "7.1.10",
           "description": "The TypeScript AI library by Vercel. Type-safe text, streaming, structured outputs, tool calling, agents, embeddings, images, audio, and video for any model via Vercel AI Gateway or direct provider packages.",
           "url": "https://www.npmjs.com/package/ai",
-          "updated": "2026-12-15T23:30:54.317Z",
+          "updated": "2026-12-17T05:04:51.479Z",
           "monthly": 208328036,
           "weekly": 51077854
         },
         {
           "name": "@ai-sdk/gateway",
-          "version": "4.0.169",
+          "version": "4.0.172",
           "description": "Vercel AI Gateway provider for the AI SDK — call 100+ models from OpenAI, Anthropic, Google, and more with one API key, fallbacks, and observability.",
           "url": "https://www.npmjs.com/package/@ai-sdk/gateway",
-          "updated": "2026-12-15T23:31:45.522Z",
+          "updated": "2026-12-17T05:01:17.236Z",
           "monthly": 202903301,
           "weekly": 49809513
         },
         {
           "name": "@ai-sdk/openai",
-          "version": "4.0.136",
+          "version": "4.0.138",
           "description": "OpenAI provider for the AI SDK — use OpenAI models in TypeScript with typed structured outputs, streaming, tool loops, and agents.",
           "url": "https://www.npmjs.com/package/@ai-sdk/openai",
-          "updated": "2026-12-15T23:30:54.550Z",
+          "updated": "2026-12-17T05:01:26.430Z",
           "monthly": 110813603,
           "weekly": 27018148
         },
         {
           "name": "@ai-sdk/anthropic",
-          "version": "4.0.121",
+          "version": "4.0.123",
           "description": "Anthropic provider for the AI SDK — use Claude models in TypeScript with typed structured outputs, streaming, tool loops, and agents.",
           "url": "https://www.npmjs.com/package/@ai-sdk/anthropic",
-          "updated": "2026-12-15T18:48:24.493Z",
+          "updated": "2026-12-17T05:00:46.538Z",
           "monthly": 106977889,
-          "weekly": 26433030
+          "weekly": 26776830
         },
         {
           "name": "@earendil-works/pi-ai",
@@ -769,28 +769,28 @@
         },
         {
           "name": "@ai-sdk/openai-compatible",
-          "version": "3.0.106",
+          "version": "3.0.107",
           "description": "OpenAI-compatible provider for the AI SDK — connect Ollama, vLLM, LM Studio, and any OpenAI-compatible API to AI SDK's TypeScript primitives.",
           "url": "https://www.npmjs.com/package/@ai-sdk/openai-compatible",
-          "updated": "2026-12-15T18:48:17.460Z",
-          "monthly": 61495003,
-          "weekly": 15598802
+          "updated": "2026-12-16T16:01:38.814Z",
+          "monthly": 62865112,
+          "weekly": 15687081
         },
         {
           "name": "@ai-sdk/google",
-          "version": "4.0.141",
+          "version": "4.0.143",
           "description": "Google Generative AI provider for the AI SDK — use Gemini models in TypeScript with typed structured outputs, streaming, tool loops, and agents.",
           "url": "https://www.npmjs.com/package/@ai-sdk/google",
-          "updated": "2026-12-15T23:30:54.425Z",
+          "updated": "2026-12-16T20:22:37.525Z",
           "monthly": 63018068,
           "weekly": 15449704
         },
         {
           "name": "@opentelemetry/instrumentation-openai",
-          "version": "0.24.1",
+          "version": "0.25.0",
           "description": "OpenTelemetry instrumentation for the `openai` OpenAI client library",
           "url": "https://www.npmjs.com/package/@opentelemetry/instrumentation-openai",
-          "updated": "2026-12-03T16:06:55.629Z",
+          "updated": "2026-12-16T19:39:04.492Z",
           "monthly": 54044184,
           "weekly": 12904972
         },
@@ -823,39 +823,39 @@
         },
         {
           "name": "@langchain/core",
-          "version": "1.5.5",
+          "version": "1.5.6",
           "description": "Core LangChain.js abstractions and schemas",
           "url": "https://www.npmjs.com/package/@langchain/core",
-          "updated": "2026-12-14T19:37:18.785Z",
+          "updated": "2026-12-16T23:08:41.389Z",
           "monthly": 38756868,
           "weekly": 9682080
         },
         {
           "name": "@ai-sdk/google-vertex",
-          "version": "5.0.163",
+          "version": "5.0.166",
           "description": "Google Vertex AI provider for the AI SDK — use Vertex AI models in TypeScript with typed structured outputs, streaming, tool loops, and agents.",
           "url": "https://www.npmjs.com/package/@ai-sdk/google-vertex",
-          "updated": "2026-12-15T23:29:14.537Z",
+          "updated": "2026-12-17T05:00:16.657Z",
           "monthly": 28118782,
           "weekly": 7175729
         },
         {
-          "name": "@json-render/core",
-          "version": "0.24.0",
-          "description": "JSON becomes real things. Define your catalog, register your components, let AI generate.",
-          "url": "https://www.npmjs.com/package/@json-render/core",
-          "updated": "2026-12-09T02:08:42.930Z",
-          "monthly": 20976841,
-          "weekly": 5582798
+          "name": "@langchain/openai",
+          "version": "1.9.0",
+          "description": "OpenAI integrations for LangChain.js",
+          "url": "https://www.npmjs.com/package/@langchain/openai",
+          "updated": "2026-12-16T23:07:47.779Z",
+          "monthly": 23722145,
+          "weekly": 5877818
         },
         {
-          "name": "langchain",
-          "version": "1.6.12",
-          "description": "Typescript bindings for langchain",
-          "url": "https://www.npmjs.com/package/langchain",
-          "updated": "2026-12-14T23:42:04.064Z",
-          "monthly": 18212927,
-          "weekly": 4601305
+          "name": "@mastra/core",
+          "version": "1.89.0",
+          "description": "Mastra is a framework for building AI-powered applications and agents with a modern TypeScript stack.",
+          "url": "https://www.npmjs.com/package/@mastra/core",
+          "updated": "2026-12-09T23:05:56.996Z",
+          "monthly": 16206104,
+          "weekly": 3916642
         }
       ]
     }
